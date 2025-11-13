@@ -16,7 +16,9 @@
 
 ## Sobre
 
-Data Engineer e Cloud Architect especializado em arquiteturas de dados na Azure, DevOps e engenharia de dados. Trabalho com pipelines ETL/ELT, data warehouses modernos e infraestrutura como código.
+Tech Lead e Data Architect com 7+ anos de experiência em engenharia de dados. Especializado em arquiteturas de dados na Azure, DevOps e pipelines ETL/ELT. Trabalho com data warehouses modernos, infraestrutura como código e plataformas de dados escaláveis.
+
+Atualmente atuando na **Nestlé** como Tech Lead e Data Architect.
 
 **pd2tech** - [Descrição da empresa será adicionada aqui]
 
@@ -56,6 +58,16 @@ Data Engineer e Cloud Architect especializado em arquiteturas de dados na Azure,
 ### Monitoring & Observability
 ![Azure Monitor](https://img.shields.io/badge/Azure%20Monitor-0089D6?style=flat-square&logo=microsoft-azure&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+
+---
+
+## Certificações
+
+![Microsoft Certified: Azure Data Engineer Associate](https://img.shields.io/badge/Microsoft%20Azure%20Data%20Engineer-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![Microsoft Certified: Azure Administrator Associate](https://img.shields.io/badge/Microsoft%20Azure%20Administrator-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![Microsoft Certified: Azure Database Administrator Associate](https://img.shields.io/badge/Microsoft%20Azure%20Database%20Admin-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![Microsoft Certified: Identity and Access Administrator](https://img.shields.io/badge/Microsoft%20Identity%20%26%20Access%20Admin-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![Databricks Data Engineer Associate](https://img.shields.io/badge/Databricks%20Data%20Engineer-FF3621?style=flat-square&logo=databricks&logoColor=white)
 
 ---
 
@@ -155,7 +167,7 @@ _Projetos da empresa serão adicionados aqui_
 
 📧 [vinicius.damiao@pd2tech.com](mailto:vinicius.damiao@pd2tech.com)
 
-🔗 [LinkedIn](#) | [GitHub](https://github.com/vinicius-prado-damiao)
+🔗 [LinkedIn](https://www.linkedin.com/in/viniciuspdamiao/) | [GitHub](https://github.com/vinicius-prado-damiao)
 
 </div>
 
